@@ -1,0 +1,2 @@
+source /home/seth/esp32_mini_oled/build/gdbinit/symbols
+source /home/seth/esp32_mini_oled/build/gdbinit/connect

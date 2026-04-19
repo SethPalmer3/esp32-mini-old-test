@@ -1,0 +1,60 @@
+Command: /home/seth/.espressif/python_env/idf6.0_py3.12_env/bin/python /home/seth/esp/esp-idf/tools/idf_monitor.py -p /dev/ttyUSB0 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 /home/seth/esp32_mini_oled/build/hello_world.elf /home/seth/esp32_mini_oled/build/bootloader/bootloader.elf -m '/home/seth/.espressif/python_env/idf6.0_py3.12_env/bin/python' '/home/seth/esp/esp-idf/tools/idf.py' '-p' '/dev/ttyUSB0'
+���FFAE6E0ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6372
+load:0x40078000,len:15928
+load:0x40080400,len:3880
+entry 0x40080638
+[0;32mI (27) boot: ESP-IDF v6.0-dev-986-g5b11d5b26a-dirty 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Jul 25 2025 19:37:45[0m
+[0;32mI (28) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v3.1[0m
+[0;32mI (34) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (52) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=088bch ( 35004) map[0m
+[0;32mI (101) esp_image: segment 1: paddr=000188e4 vaddr=3ff80000 size=00024h (    36) load[0m
+[0;32mI (101) esp_image: segment 2: paddr=00018910 vaddr=3ffb0000 size=02410h (  9232) load[0m
+[0;32mI (109) esp_image: segment 3: paddr=0001ad28 vaddr=40080000 size=052f0h ( 21232) load[0m
+[0;32mI (122) esp_image: segment 4: paddr=00020020 vaddr=400d0020 size=0f134h ( 61748) map[0m
+[0;32mI (144) esp_image: segment 5: paddr=0002f15c vaddr=400852f0 size=07e38h ( 32312) load[0m
+[0;32mI (164) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (164) boot: Disabling RNG early entropy source...[0m
+[0;32mI (174) cpu_start: Multicore app[0m
+[0;32mI (183) cpu_start: Pro cpu start user code[0m
+[0;32mI (183) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (183) app_init: Application information:[0m
+[0;32mI (183) app_init: Project name:     hello_world[0m
+[0;32mI (187) app_init: App version:      1[0m
+[0;32mI (190) app_init: Compile time:     Jul 25 2025 19:37:32[0m
+[0;32mI (195) app_init: ELF file SHA256:  244aa72a5...[0m
+[0;32mI (200) app_init: ESP-IDF:          v6.0-dev-986-g5b11d5b26a-dirty[0m
+[0;32mI (206) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (209) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (213) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (218) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (224) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (229) heap_init: At 3FFB2C98 len 0002D368 (180 KiB): DRAM[0m
+[0;32mI (234) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (239) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (245) heap_init: At 4008D128 len 00012ED8 (75 KiB): IRAM[0m
+[0;33mW (251) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig[0m
+[0;32mI (263) spi_flash: detected chip: generic[0m
+[0;32mI (267) spi_flash: flash io: dio[0m
+[0;33mW (270) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (282) main_task: Started on CPU0[0m
+[0;32mI (292) main_task: Calling app_main()[0m
+I2C master and SSD1306 device created successfully.
+ssd1306 initalized
+x: 64, y: 32, index: 4160, bit: 0x: 64, y: 33, index: 4288, bit: 0x: 64, y: 34, index: 4416, bit: 0x: 64, y: 35, index: 4544, bit: 0x: 64, y: 36, index: 4672, bit: 0x: 64, y: 37, index: 4800, bit: 0x: 64, y: 38, index: 4928, bit: 0x: 64, y: 39, index: 5056, bit: 0x: 64, y: 40, index: 5184, bit: 0x: 64, y: 41, index: 5312, bit: 0x: 64, y: 42, index: 5440, bit: 0x: 64, y: 43, index: 5568, bit: 0x: 64, y: 44, index: 5696, bit: 0x: 64, y: 45, index: 5824, bit: 0x: 64, y: 46, index: 5952, bit: 0x: 64, y: 47, index: 6080, bit: 0x: 64, y: 48, index: 6208, bit: 0x: 64, y: 49, index: 6336, bit: 0x: 64, y: 50, index: 6464, bit: 0x: 64, y: 51, index: 6592, bit: 0x: 64, y: 52, index: 6720, bit: 0x: 64, y: 53, index: 6848, bit: 0x: 64, y: 54, index: 6976, bit: 0x: 64, y: 55, index: 7104, bit: 0x: 64, y: 56, index: 7232, bit: 0x: 64, y: 57, index: 7360, bit: 0x: 64, y: 58, index: 7488, bit: 0x: 64, y: 59, index: 7616, bit: 0x: 64, y: 60, index: 7744, bit: 0x: 64, y: 61, index: 7872, bit: 0x: 64, y: 62, index: 8000, bit: 0x: 64, y: 63, index: 8128, bit: 0x: 64, y: 64, index: 8256, bit: 0x: 64, y: 65, index: 8384, bit: 0x: 64, y: 66, index: 8512, bit: 0x: 64, y: 67, index: 8640, bit: 0x: 64, y: 68, index: 8768, bit: 0x: 64, y: 69, index: 8896, bit: 0x: 64, y: 70, index: 9024, bit: 0x: 64, y: 71, index: 9152, bit: 0x: 64, y: 72, index: 9280, bit: 0x: 64, y: 73, index: 9408, bit: 0x: 64, y: 74, index: 9536, bit: 0x: 64, y: 75, index: 9664, bit: 0x: 64, y: 76, index: 9792, bit: 0x: 64, y: 77, index: 9920, bit: 0x: 64, y: 78, index: 10048, bit: 0x: 64, y: 79, index: 10176, bit: 0x: 64, y: 80, index: 10304, bit: 0x: 64, y: 81, index: 10432, bit: 0x: 64, y: 82, index: 10560, bit: 0x: 64, y: 83, index: 10688, bit: 0x: 64, y: 84, index: 10816, bit: 0x: 64, y: 85, index: 10944, bit: 0x: 64, y: 86, index: 11072, bit: 0x: 64, y: 87, index: 11200, bit: 0x: 64, y: 88, index: 11328, bit: 0x: 64, y: 89, index: 11456, bit: 0x: 64, y: 90, index: 11584, bit: 0x: 64, y: 91, index: 11712, bit: 0x: 64, y: 92, index: 11840, bit: 0x: 64, y: 93, index: 11968, bit: 0x: 64, y: 94, index: 12096, bit: 0x: 64, y: 95, index: 12224, bit: 0x: 64, y: 96, index: 12352, bit: 0x: 64, y: 97, index: 12480, bit: 0x: 64, y: 98, index: 12608, bit: 0x: 64, y: 99, index: 12736, bit: 0x: 64, y: 100, index: 12864, bit: 0x: 64, y: 101, index: 12992, bit: 0x: 64, y: 102, index: 13120, bit: 0x: 64, y: 103, index: 13248, bit: 0x: 64, y: 104, index: 13376, bit: 0x: 64, y: 105, index: 13504, bit: 0x: 64, y: 106, index: 13632, bit: 0x: 64, y: 107, index: 13760, bit: 0x: 64, y: 108, index: 13888, bit: 0x: 64, y: 109, index: 14016, bit: 0x: 64, y: 110, index: 14144, bit: 0x: 64, y: 111, index: 14272, bit: 0x: 64, y: 112, index: 14400, bit: 0x: 64, y: 113, index: 14528, bit: 0x: 64, y: 114, index: 14656, bit: 0x: 64, y: 115, index: 14784, bit: 0x: 64, y: 116, index: 14912, bit: 0x: 64, y: 117, index: 15040, bit: 0x: 64, y: 118, index: 15168, bit: 0x: 64, y: 119, index: 15296, bit: 0x: 64, y: 120, index: 15424, bit: 0x: 64, y: 121, index: 15552, bit: 0x: 64, y: 122, index: 15680, bit: 0x: 64, y: 123, index: 15808, bit: 0x: 64, y: 124, index: 15936, bit: 0x: 64, y: 125, index: 16064, bit: 0x: 64, y: 126, index: 16192, bit: 0x: 64, y: 127, index: 16320, bit: 0x: 64, y: 128, index: 16448, bit: 0x: 64, y: 127, index: 16320, bit: 0x: 64, y: 126, index: 16192, bit: 0x: 64, y: 125, index: 16064, bit: 0x: 64, y: 124, index: 15936, bit: 0x: 64, y: 123, index: 15808, bit: 0x: 64, y: 122, index: 15680, bit: 0x: 64, y: 121, index: 15552, bit: 0x: 64, y: 120, index: 15424, bit: 0x: 64, y: 119, index: 15296, bit: 0x: 64, y: 118, index: 15168, bit: 0x: 64, y: 117, index: 15040, bit: 0x: 64, y: 116, index: 14912, bit: 0x: 64, y: 115, index: 14784, bit: 0x: 64, y: 114, index: 14656, bit: 0x: 64, y: 113, index: 14528, bit: 0x: 64, y: 112, index: 14400, bit: 0x: 64, y: 111, index: 14272, bit: 0x: 64, y: 110, index: 14144, bit: 0x: 64, y: 109, index: 14016, bit: 0x: 64, y: 108, index: 13888, bit: 0x: 64, y: 107, index: 13760, bit: 0x: 64, y: 106, index: 13632, bit: 0x: 64, y: 105, index: 13504, bit: 0x: 64, y: 104, index: 13376, bit: 0x: 64, y: 103, index: 13248, bit: 0x: 64, y: 102, index: 13120, bit: 0x: 64, y: 101, index: 12992, bit: 0x: 64, y: 100, index: 12864, bit: 0x: 64, y: 99, index: 12736, bit: 0x: 64, y: 98, index: 12608, bit: 0x: 64, y: 97, index: 12480, bit: 0x: 64, y: 96, index: 12352, bit: 0x: 64, y: 95, index: 12224, bit: 0x: 64, y: 94, index: 12096, bit: 0x: 64, y: 93, index: 11968, bit: 0x: 64, y: 92, index: 11840, bit: 0x: 64, y: 91, index: 11712, bit: 0x: 64, y: 90, index: 11584, bit: 0x: 64, y: 89, index: 11456, bit: 0x: 64, y: 88, index: 11328, bit: 0x: 64, y: 87, index: 11200, bit: 0x: 64, y: 86, index: 11072, bit: 0x: 64, y: 85, index: 10944, bit: 0x: 64, y: 84, index: 10816, bit: 0x: 64, y: 83, index: 10688, bit: 0x: 64, y: 82, index: 10560, bit: 0x: 64, y: 81, index: 10432, bit: 0x: 64, y: 80, index: 10304, bit: 0x: 64, y: 79, index: 10176, bit: 0x: 64, y: 78, index: 10048, bit: 0x: 64, y: 77, index: 9920, bit: 0x: 64, y: 76, index: 9792, bit: 0x: 64, y: 75, index: 9664, bit: 0x: 64, y: 74, index: 9536, bit: 0x: 64, y: 73, index: 9408, bit: 0x: 64, y: 72, index: 9280, bit: 0x: 64, y: 71, index: 9152, bit: 0x: 64, y: 70, index: 9024, bit: 0x: 64, y: 69, index: 8896, bit: 0x: 64, y: 68, index: 8768, bit: 0x: 64, y: 67, index: 8640, bit: 0x: 64, y: 66, index: 8512, bit: 0x: 64, y: 65, index: 8384, bit: 0x: 64, y: 64, index: 8256, bit: 0x: 64, y: 63, index: 8128, bit: 0x: 64, y: 62, index: 8000, bit: 0x: 64, y: 61, index: 7872, bit: 0x: 64, y: 60, index: 7744, bit: 0x: 64, y: 59, index: 7616, bit: 0x: 64, y: 58, index: 7488, bit: 0x: 64, y: 57, index: 7360, bit: 0x: 64, y: 56, index: 7232, bit: 0x: 64, y: 55, index: 7104, bit: 0x: 64, y: 54, index: 6976, bit: 0x: 64, y: 53, index: 6848, bit: 0x: 64, y: 52, index: 6720, bit: 0x: 64, y: 51, index: 6592, bit: 0x: 64, y: 50, index: 6464, bit: 0x: 64, y: 49, index: 6336, bit: 0x: 64, y: 48, index: 6208, bit: 0x: 64, y: 47, index: 6080, bit: 0x: 64, y: 46, index: 5952, bit: 0x: 64, y: 45, index: 5824, bit: 0x: 64, y: 44, index: 5696, bit: 0x: 64, y: 43, index: 5568, bit: 0x: 64, y: 42, index: 5440, bit: 0x: 64, y: 41, index: 5312, bit: 0x: 64, y: 40, index: 5184, bit: 0x: 64, y: 39, index: 5056, bit: 0x: 64, y: 38, index: 4928, bit: 0x: 64, y: 37, index: 4800, bit: 0x: 64, y: 36, index: 4672, bit: 0x: 64, y: 35, index: 4544, bit: 0x: 64, y: 34, index: 4416, bit: 0x: 64, y: 33, index: 4288, bit: 0x: 64, y: 32, index: 4160, bit: 0x: 64, y: 31, index: 4032, bit: 0x: 64, y: 30, index: 3904, bit: 0x: 64, y: 29, index: 3776, bit: 0x: 64, y: 28, index: 3648, bit: 0x: 64, y: 27, index: 3520, bit: 0x: 64, y: 26, index: 3392, bit: 0x: 64, y: 25, index: 3264, bit: 0x: 64, y: 24, index: 3136, bit: 0x: 64, y: 23, index: 3008, bit: 0x: 64, y: 22, index: 2880, bit: 0x: 64, y: 21, index: 2752, bit: 0x: 64, y: 20, index: 2
